@@ -31,19 +31,19 @@ public class paterns {
         // }
        // ____________________________________________________________
          
-        // for (int i = 1; i<=6; i++){
-        //     for(int j = 1; j<=(6-i); j++)
-        //     System.out.print("  ");
-        //     for(int j=1; j<=i; j++){
+        for (int i = 1; i<=6; i++){
+            for(int j = 1; j<=(6-i); j++)
+            System.out.print("  ");
+            for(int j=1; j<=i; j++){
 
-        //     if( j==1||  i==j)
-        //     System.out.print("* ");
-        //     else
-        //     System.out.print("  ");
+            if( j==1||  i==j)
+            System.out.print("* ");
+            else
+            System.out.print("  ");
             
-        //     }
-        // System.out.println();
-        // }
+            }
+        System.out.println();
+        }
         // for (int i = 5; i>=1; i--){
         //     for(int j = 1; j<=(6-i); j++)
         //     System.out.print("  ");
@@ -559,7 +559,8 @@ public class paterns {
     //        for(int j = 1; j<=n-i; j++){
     //            System.out.print(" ");
     //        }
-    //        for( int a = 1; a <= 3; a++){
+    //        for( int a = 1; a <= i; a++){
+    //         for (int j = 1; j<=i; j++)
     //            System.out.print("*");
     //        }
     //        System.out.println();
@@ -568,7 +569,7 @@ public class paterns {
 
 //        problem 1
         //  int n = 10;
-        //  //  for upper part
+        
         //  for(int i = 1; i<=n; i++) {
         //      for(int j= 1; j<=i; j++) {
 

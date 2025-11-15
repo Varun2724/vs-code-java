@@ -11,5 +11,7 @@ public class demo2 {
             System.out.print(arr[i] + " ");
             i++;
         }
+        demo1.name hello = new demo1.name();
+        hello.name = "hello";
     }
 }

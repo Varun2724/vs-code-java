@@ -1,15 +1,11 @@
-
-
 import java.util.Scanner;
 
 public class ATM {
 
     private Scanner input;
-
-    // BankAccount object 
     private BankAccount account;
 
-    // initialize menu 
+ 
     private final int WITHDRAW = 1;
     private final int DEPOSIT = 2;
     private final int CHECK_BALANCE = 3;
@@ -17,25 +13,19 @@ public class ATM {
 
    
     public ATM(BankAccount account) {
-        // the input scanner
         input = new Scanner(System.in);
-
-        // Initialize the bank account
         this.account = account;
     }
 
-    // method to display the user interface and user choices
     public void run() {
       
         System.out.println("Welcome to the ATM!");
 
-        // Declare and initialize a variable 
         int choice = 0;
 
-        // Loop until user chooses to exit
+
         while (choice != EXIT) {
 
-            // Display the menu options
             System.out.println("\nPlease choose an option:");
             System.out.println(WITHDRAW + ". Withdraw");
             System.out.println(DEPOSIT + ". Deposit");
@@ -46,7 +36,7 @@ public class ATM {
             System.out.print("Your choice: ");
             choice = input.nextInt();
 
-            // Perform different actions based on the user's choice
+          
             switch (choice) {
                 case WITHDRAW:
                    

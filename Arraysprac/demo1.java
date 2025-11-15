@@ -1,5 +1,9 @@
 package Arraysprac;
 import java.util.*;
+class demo {
+    String name;
+    int age;
+}
 
 public class demo1 {
     public static void main (String[] args){
@@ -8,6 +12,9 @@ public class demo1 {
         for(int i=0; i<arr.length; i++){
             System.out.print(arr[i] + " ");
         }
+    }
+
+    public interface name {
     }
     
 }

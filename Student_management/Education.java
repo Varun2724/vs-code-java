@@ -52,5 +52,6 @@ public class Education {
 
     public String getCourse() {
         return course;
+        
     }
 }

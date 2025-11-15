@@ -7,7 +7,7 @@ public class emirpnumber {
         boolean flag = true;    
         if(num<=2)
         {
-            num = 2;
+            //num = 2;
             flag = false;
 
         } while(flag){

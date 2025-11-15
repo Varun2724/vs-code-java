@@ -5,10 +5,10 @@ import java.util.*;
 public class panagram {
     public static void main(String[] args) {
         
-        String str = "hello";
+        String str = "helo";
 
         panagram(str);
-         if(panagram(str1,str2))
+         if(panagram(str))
         System.out.println("panagram");
         else
         System.out.println("is not panagram");
@@ -19,10 +19,10 @@ public class panagram {
 
     }
 
-    public static void panagram(String str) 
+    public static boolean panagram(String str){
           char [] arr = str.toCharArray();
 
-         for( int i = 0; i<arr.length-1;i++){
+        for( int i = 0; i<arr.length-1;i++){
             for(int j = i+1; j<arr.length; j++){
                 if(arr[i] > arr[j]){
                     char temp = arr[i];
@@ -32,6 +32,7 @@ public class panagram {
             }
                 
             
+        }
+        return true;
     }
-    
 }
